@@ -1,4 +1,7 @@
 Welcome to the Drones wiki!
 
-* [git rules](https://github.com/Gradient-PG/Drones/wiki/Git-rules)
-* [sanity and pre-hooks](https://github.com/Gradient-PG/Drones/wiki/sanity-and-pre-hooks)
+Please refer to pages linked below for a set of guidelines on developing code in our project.
+
+## Table of contents
+* [Git rules](https://github.com/Gradient-PG/Drones/wiki/Git-rules)
+* [Sanity and pre-commit hooks](https://github.com/Gradient-PG/Drones/wiki/sanity-and-pre-hooks)
