@@ -1,7 +1,7 @@
 This page will explain you all rules applied to this repository. If you have no experience with Git I **highly** recommend to do some tutorial.
 
 ## Branches
-Currently we have main branch and 5 product branches. Each of them requires a review before commit and to pass sanity checks. If you work on something, you should create your own branch. After it's finished, you should merge it to your product branch. After product branch is ready to be used by another team members, it should be merged to main branch. If you want to create new branch, you should use [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles) format e.g. image-processing
+Currently we have a main branch and 5 product branches. Each of them requires a review before commit and to pass sanity checks. If you work on something, you should create your own branch. After it's finished, you should merge it to your product branch. After product branch is ready to be used by another team members, it should be merged to main branch. If you want to create new branch, you should use [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles) format e.g. image-processing
 
 ## Commits
 All your commits should be well-named. Name should describe in few words, what was made in this commit e.g. Added method X, fixed method Y, removed redundant code. Commits should have a description after the title, which will tell more specific information about this commit.
