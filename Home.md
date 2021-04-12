@@ -5,3 +5,4 @@ Please refer to pages linked below for a set of guidelines on developing code in
 ## Table of contents
 * [Git rules](https://github.com/Gradient-PG/Drones/wiki/Git-rules)
 * [Sanity and pre-commit hooks](https://github.com/Gradient-PG/Drones/wiki/sanity-and-pre-hooks)
+* [normalization](https://github.com/Gradient-PG/Drones/wiki/Normalization)
