@@ -1,5 +1,3 @@
-# Connectivity module
-
 ## Scope of the module
 
 Connectivity module should enable connection with the drone.
